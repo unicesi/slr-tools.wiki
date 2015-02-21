@@ -10,9 +10,11 @@
 ## Requirements
 
 **Java**
+
 Download and install the latest version of the JDK 7.
 
 **IDE**
+
 Download and install Eclipse IDE Luna for Java EE Developers from http://www.eclipse.org/downloads/
 
 ## Steps
